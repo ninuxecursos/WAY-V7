@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /conta
+Disallow: /api/
+Disallow: /reservation
+Disallow: /checkout
+
+Sitemap: /sitemap.xml
